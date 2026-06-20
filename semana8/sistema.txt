@@ -1,0 +1,11 @@
+Comando: uname -a
+
+Este comando muestra información del sistema operativo, incluyendo el nombre del sistema, versión del kernel, arquitectura y otros detalles técnicos.
+
+Comando: whoami
+
+Este comando muestra el nombre del usuario que está ejecutando la sesión actual en el sistema.
+
+Importancia:
+
+Conocer la información del sistema es útil para administrar servidores porque permite verificar el entorno de trabajo, identificar el sistema operativo utilizado, comprobar permisos de usuario y facilitar tareas de mantenimiento, configuración y seguridad.
